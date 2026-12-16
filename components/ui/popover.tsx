@@ -65,7 +65,7 @@ export function Popover({
     const el = panel.current;
     if (!el || !anchor || phone) return;
     const r = anchor.getBoundingClientRect();
-    const vw = window.innerWidth;
+    const vw = document.documentElement.clientWidth; // excludes the scrollbar, unlike innerWidth
     const vh = window.innerHeight;
     const w = Math.min(el.offsetWidth, vw - EDGE * 2);
     const h = el.offsetHeight;
@@ -184,7 +184,8 @@ export function Popover({
         onKeyDown={onKeyDown}
         style={{ position: "fixed", ...pos }}
         className={cn(
-          "z-[120] flex flex-col overflow-hidden rounded-xl bg-white shadow-[0_18px_50px_-12px_rgb(7_30_51/0.45)] ring-1 ring-navy/10 animate-[popIn_140ms_ease-out]",
+          // w-max: size to content, not to the space left of the anchor (else it squashes near the right edge, e.g. in the chat).
+          "z-[120] flex w-max max-w-[calc(100vw-16px)] flex-col overflow-hidden rounded-xl bg-white shadow-[0_18px_50px_-12px_rgb(7_30_51/0.45)] ring-1 ring-navy/10 animate-[popIn_140ms_ease-out]",
           className,
         )}
       >
