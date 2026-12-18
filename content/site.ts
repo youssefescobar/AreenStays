@@ -81,7 +81,6 @@ export const dict = {
     guests: "guests",
     photo: "Photo coming soon",
     home: {
-      welcomeEyebrow: "Welcome to Areen",
       welcomeTitle: "A calm, crystal-clear retreat in north Jeddah.",
       welcomeBody:
         "Thoughtful rooms, warm Saudi hospitality and a quiet address in Al Basateen. Whether you are here for business, family or Umrah, Areen is designed to make every day of your stay feel effortless.",
@@ -167,7 +166,6 @@ export const dict = {
     guests: "ضيوف",
     photo: "الصورة قريباً",
     home: {
-      welcomeEyebrow: "أهلاً بكم في أرين",
       welcomeTitle: "ملاذ هادئ وصافٍ كالكريستال في شمال جدة.",
       welcomeBody:
         "غرف مدروسة بعناية، وضيافة سعودية دافئة، وعنوان هادئ في حي البساتين. سواء كانت زيارتك للعمل أو مع العائلة أو لأداء العمرة، صُمم أرين ليجعل كل يوم من إقامتك سهلاً ومريحاً.",
