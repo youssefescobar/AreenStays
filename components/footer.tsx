@@ -4,7 +4,7 @@ import { href, type Locale } from "@/lib/i18n";
 import { hotel, type Dict } from "@/content/site";
 import { telUrl } from "@/lib/contact";
 import { AreenLogo } from "./areen-logo";
-import { Button } from "./button";
+import { SubscribeForm } from "./subscribe-form";
 
 export function Footer({ locale, t }: { locale: Locale; t: Dict }) {
   const links = [
@@ -23,16 +23,9 @@ export function Footer({ locale, t }: { locale: Locale; t: Dict }) {
           <div>
             <p className="eyebrow text-gold">{t.footer.newsletter}</p>
             <p className="mt-2 text-xl font-light text-white">{t.footer.newsletterTitle}</p>
+            <p className="mt-2 max-w-lg text-sm text-white/60">{t.footer.newsletterBody}</p>
           </div>
-          <form className="flex w-full max-w-md" action="#">
-            <input
-              type="email"
-              placeholder={t.footer.email}
-              aria-label={t.footer.email}
-              className="h-11 flex-1 border border-white/20 bg-transparent px-4 text-sm text-white outline-none placeholder:text-white/40 focus:border-gold"
-            />
-            <Button type="submit">{t.footer.subscribe}</Button>
-          </form>
+          <SubscribeForm locale={locale} t={t} />
         </div>
 
         <div className="grid gap-10 py-12 md:grid-cols-[1.4fr_1fr_1fr_1fr]">
