@@ -68,7 +68,7 @@ export default async function Home({ params }: LocaleParams) {
       <section className="bg-navy-deep px-4 py-24 sm:px-6 lg:px-8">
         <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-2 lg:items-center">
           <Reveal className="lg:order-2">
-            <Photo src="/shuttle.jpg" label={t.home.shuttleTitle} className="aspect-[4/3] w-full" />
+            <Photo src={photo(media, "home.shuttle", "/shuttle.jpg")} label={t.home.shuttleTitle} className="aspect-[4/3] w-full" />
           </Reveal>
           <Reveal delay={150}>
             <SectionHeading eyebrow={t.home.shuttleEyebrow} title={t.home.shuttleTitle} intro={t.home.shuttleBody} light />
