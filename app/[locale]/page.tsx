@@ -16,6 +16,7 @@ import { RoomCard } from "@/components/room-card";
 import { OfferCard } from "@/components/offer-card";
 import { Photo } from "@/components/photo";
 import { Reveal } from "@/components/reveal";
+import { whatsappUrl } from "@/lib/contact";
 
 export async function generateMetadata({ params }: LocaleParams) {
   const { locale, t } = await resolve(params);
@@ -62,6 +63,25 @@ export default async function Home({ params }: LocaleParams) {
             </ul>
           </div>
         </Reveal>
+      </section>
+
+      <section className="bg-navy-deep px-4 py-24 sm:px-6 lg:px-8">
+        <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-2 lg:items-center">
+          <Reveal className="lg:order-2">
+            <Photo src="/shuttle.jpg" label={t.home.shuttleTitle} className="aspect-[4/3] w-full" />
+          </Reveal>
+          <Reveal delay={150}>
+            <SectionHeading eyebrow={t.home.shuttleEyebrow} title={t.home.shuttleTitle} intro={t.home.shuttleBody} light />
+            <a
+              href={whatsappUrl(t.home.shuttleMessage)}
+              target="_blank"
+              rel="noopener"
+              className="mt-8 inline-flex h-11 items-center gap-2 bg-gold px-6 text-xs font-semibold uppercase tracking-[0.2em] text-navy-deep hover:bg-gold-soft"
+            >
+              <Plane size={16} /> {t.home.shuttleCta}
+            </a>
+          </Reveal>
+        </div>
       </section>
 
       <section

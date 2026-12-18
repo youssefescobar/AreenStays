@@ -5,8 +5,8 @@
 export const hotel = {
   name: { en: "Areen Albasateen Hotel", ar: "فندق أرين البساتين" },
   domain: "https://www.areenstay.com", // the live site redirects the bare domain to www
-  phone: "+966 12 000 0000", // TODO real number
-  whatsapp: "966500000000", // TODO real WhatsApp number, digits only with country code
+  phone: "+966 55 126 2911",
+  whatsapp: "966551262911", // digits only with country code
   email: "stay@areenstay.com",
   address: {
     en: "Al Basateen District, Jeddah, Saudi Arabia",
@@ -97,6 +97,11 @@ export const dict = {
       offersEyebrow: "Offers",
       umrahTitle: "Your calm base for Umrah",
       umrahBody: "Flexible check-in, transfers to Makkah and quiet rooms to rest between visits.",
+      shuttleEyebrow: "Free for guests",
+      shuttleTitle: "Free airport shuttle, both ways",
+      shuttleBody: "Our hotel van meets you at King Abdulaziz Airport and brings you back for your flight, at no extra cost. Send us your flight details on WhatsApp and we will be there.",
+      shuttleCta: "Arrange my pickup",
+      shuttleMessage: "Hello, I'd like to arrange the free airport shuttle. My flight details:",
     },
     footer: {
       newsletter: "Newsletter",
@@ -173,6 +178,11 @@ export const dict = {
       offersEyebrow: "العروض",
       umrahTitle: "محطتك الهادئة لأداء العمرة",
       umrahBody: "وصول مرن، وتنقلات إلى مكة المكرمة، وغرف هادئة للراحة بين الزيارات.",
+      shuttleEyebrow: "مجاناً للنزلاء",
+      shuttleTitle: "توصيل مجاني من وإلى المطار",
+      shuttleBody: "تستقبلك سيارة الفندق في مطار الملك عبدالعزيز وتعيدك إليه لموعد رحلتك، دون أي تكلفة إضافية. أرسل لنا تفاصيل رحلتك عبر واتساب وسنكون بانتظارك.",
+      shuttleCta: "رتّب توصيلي",
+      shuttleMessage: "مرحباً، أود ترتيب التوصيل المجاني من المطار. تفاصيل رحلتي:",
     },
     footer: {
       newsletter: "النشرة البريدية",
