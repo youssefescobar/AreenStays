@@ -35,7 +35,7 @@ export function hotelJsonLd(locale: Locale) {
     logo: `${hotel.domain}/brand/areen-logo.svg`,
     image: `${hotel.domain}/og.png`,
     telephone: hotel.phone,
-    email: hotel.email,
+    email: hotel.emails[0],
     address: {
       "@type": "PostalAddress",
       streetAddress: hotel.address[locale],
@@ -48,6 +48,5 @@ export function hotelJsonLd(locale: Locale) {
     starRating: { "@type": "Rating", ratingValue: hotel.stars },
     amenityFeature: [{ "@type": "LocationFeatureSpecification", name: "Swimming pool", value: true }],
     priceRange: "SAR 450 – 1800",
-    sameAs: Object.values(hotel.social),
   };
 }

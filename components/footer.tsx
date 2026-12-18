@@ -40,12 +40,14 @@ export function Footer({ locale, t }: { locale: Locale; t: Dict }) {
                 {hotel.phone}
               </a>
             </li>
-            <li className="flex gap-3">
-              <Mail size={16} className="shrink-0 text-gold" />
-              <a href={`mailto:${hotel.email}`} className="hover:text-gold">
-                {hotel.email}
-              </a>
-            </li>
+            {hotel.emails.map((email) => (
+              <li key={email} className="flex gap-3">
+                <Mail size={16} className="shrink-0 text-gold" />
+                <a href={`mailto:${email}`} className="hover:text-gold">
+                  {email}
+                </a>
+              </li>
+            ))}
           </ul>
           <ul className="grid grid-cols-2 gap-3 text-sm md:grid-cols-1">
             {links.map((l) => (
@@ -66,11 +68,6 @@ export function Footer({ locale, t }: { locale: Locale; t: Dict }) {
                   </a>
                 </li>
               ))}
-              <li className="flex gap-4 pt-2">
-                <a href={hotel.social.instagram} target="_blank" rel="noopener" className="hover:text-gold">Instagram</a>
-                <a href={hotel.social.x} target="_blank" rel="noopener" className="hover:text-gold">X</a>
-                <a href={hotel.social.tiktok} target="_blank" rel="noopener" className="hover:text-gold">TikTok</a>
-              </li>
             </ul>
           </div>
         </div>

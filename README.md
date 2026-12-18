@@ -32,7 +32,7 @@ their saved choice (cookie set by the language switch) → Arabic for visitors i
 
 All text and contact details live in `content/`, in both languages:
 
-- `content/site.ts`: phone, WhatsApp, email, address, social links, booking-site listings, and all shared UI text. Values marked `TODO` are placeholders.
+- `content/site.ts`: phone, WhatsApp, email, address, booking-site listings, and all shared UI text. Values marked `TODO` are placeholders.
 - `content/dining.ts`, `content/offers.ts`: one entry per venue / offer.
 - Rooms (names, prices, photos, room numbers) are managed in the admin app → Rooms, and read from the backend's `/api/rooms`.
 - `content/pages.ts`: intro text for the inner pages, Umrah features, gallery captions, drive times.

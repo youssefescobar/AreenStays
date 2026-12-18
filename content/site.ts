@@ -7,7 +7,7 @@ export const hotel = {
   domain: "https://www.areenstay.com", // the live site redirects the bare domain to www
   phone: "+966 55 126 2911",
   whatsapp: "966551262911", // digits only with country code
-  email: "stay@areenstay.com",
+  emails: ["info@areenstay.com", "stay@areenstay.com"],
   address: {
     en: "Al Basateen District, Jeddah, Saudi Arabia",
     ar: "حي البساتين، جدة، المملكة العربية السعودية",
@@ -17,15 +17,9 @@ export const hotel = {
   checkIn: "15:00",
   checkOut: "12:00",
   stars: 4, // TODO confirm classification
-  social: {
-    instagram: "https://instagram.com/", // TODO
-    x: "https://x.com/", // TODO
-    tiktok: "https://tiktok.com/", // TODO
-  },
   // Booking-site listings, shown in the footer
   listings: [
-    { name: "Booking.com", url: "https://www.booking.com/" }, // TODO hotel listing URLs
-    { name: "Agoda", url: "https://www.agoda.com/" },
+    { name: "Booking.com", url: "https://www.booking.com/Share-xa219w" },
     { name: "Google Maps", url: "https://maps.app.goo.gl/jnhZDoRNCrQKpSK5A" },
   ],
 };

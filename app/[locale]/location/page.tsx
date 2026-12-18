@@ -23,7 +23,7 @@ export default async function LocationPage({ params }: LocaleParams) {
     { icon: MapPin, label: hotel.address[locale], href: hotel.mapsUrl },
     { icon: Phone, label: hotel.phone, href: telUrl, ltr: true },
     { icon: MessageCircle, label: t.whatsapp, href: whatsappUrl() },
-    { icon: Mail, label: hotel.email, href: `mailto:${hotel.email}` },
+    ...hotel.emails.map((email) => ({ icon: Mail, label: email, href: `mailto:${email}` })),
   ];
 
   return (
