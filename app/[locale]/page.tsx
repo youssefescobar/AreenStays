@@ -46,8 +46,11 @@ export default async function Home({ params }: LocaleParams) {
       <section className="px-4 py-24 sm:px-6 lg:px-8">
         <Reveal className="mx-auto grid max-w-6xl gap-12 lg:grid-cols-[1.2fr_1fr] lg:items-center">
           <div>
-            <p className="eyebrow text-crystal">{t.home.welcomeEyebrow}</p>
-            <h1 className="mt-4 text-4xl font-light leading-tight text-navy sm:text-5xl">{t.home.welcomeTitle}</h1>
+            {/* The hotel's full name sits in the h1 so Google ties the page to name searches */}
+            <h1 className="text-4xl font-light leading-tight text-navy sm:text-5xl">
+              <span className="eyebrow mb-4 block text-crystal">{hotel.name[locale]}</span>
+              {t.home.welcomeTitle}
+            </h1>
           </div>
           <div className="space-y-6">
             <p className="leading-relaxed text-ink/75">{t.home.welcomeBody}</p>
