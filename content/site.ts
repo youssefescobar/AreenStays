@@ -4,6 +4,8 @@
  */
 export const hotel = {
   name: { en: "Areen Albasateen Hotel", ar: "فندق أرين البساتين" },
+  // Other spellings people search for; given to Google as alternateName
+  altNames: ["Areen Al Basateen Hotel", "Areen Hotel Jeddah", "فندق ارين البساتين", "أرين البساتين"],
   domain: "https://www.areenstay.com", // the live site redirects the bare domain to www
   phone: "+966 55 126 2911",
   whatsapp: "966551262911", // digits only with country code

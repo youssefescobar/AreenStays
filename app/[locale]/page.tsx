@@ -20,7 +20,8 @@ import { whatsappUrl } from "@/lib/contact";
 
 export async function generateMetadata({ params }: LocaleParams) {
   const { locale, t } = await resolve(params);
-  return pageMetadata(locale, "", `${hotel.name[locale]} · ${t.tagline}`, t.home.welcomeBody);
+  const where = locale === "ar" ? "فندق في حي البساتين، جدة" : "Hotel in Al Basateen, Jeddah";
+  return pageMetadata(locale, "", `${hotel.name[locale]} · ${where}`, t.home.welcomeBody);
 }
 
 const factIcons = [MapPin, Plane, Waves, WavesLadder];
